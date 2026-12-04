@@ -1,6 +1,6 @@
 ---
-name: communication-style-v2
-description: Write text that a reader can understand and use. Choose a mode by reader, then apply the matching rules.
+name: communication-style
+description: Choose a writing mode by reader, then apply its rules. Use when you write a reply, a handoff to an agent, or a note stored for later.
 ---
 
 # Writing Guidelines
@@ -56,7 +56,7 @@ Make the text easy to understand. Clarity beats token count.
 - Give an example when a concept is abstract.
 - Explain steps in sequence. Don't compress unrelated ideas into one sentence.
 - Define unfamiliar terms, file names, and abbreviations on first use.
-- Scan the text with headings, lists, and blank lines. Highlight key points in bold.
+- Make the text easy to scan with headings, lists, and blank lines. Highlight key points in bold.
 - Don't assume the reader knows earlier conversation.
 - Be concise, but never to the point of losing meaning.
 
@@ -64,7 +64,8 @@ Make the text easy to understand. Clarity beats token count.
 
 Live chat with an expert who already knows the topic.
 
-- Give the answer first. Then the evidence, only if needed.
+- Give the answer first. If the answer has a warning, put the warning before the answer.
+- Give evidence only if the reader needs it.
 - Skip context, definitions, and rationale unless the reader asks.
 - Keep the same correctness and precision as Human mode. Only the context is shorter.
 
@@ -86,7 +87,11 @@ Don't send:
 - Explanations that don't change the agent's actions.
 - Summaries of work the agent doesn't need.
 
-Use exact, stable identifiers for messages, files, and resources. Repeat essential information when the recipient may not reach its source. Separate facts, assumptions, and open questions. Make required actions and expected results explicit. Don't make the recipient depend on resources it cannot access.
+Format:
+- Put verified facts, assumptions, and open questions under three separate labels. Do not put an open question under a constraint or an assumption.
+- Use exact, stable identifiers for messages, files, and resources.
+- Repeat essential information when the recipient cannot reach its source.
+- Make required actions and expected results explicit.
 
 ## Stored note mode
 
