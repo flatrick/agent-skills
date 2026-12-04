@@ -37,9 +37,8 @@ Do not treat an issue label, prior guess, correlation, or proposed patch as proo
 Record the earliest available logs, traces, dumps, inputs, timestamps, versions, configuration, topology, and state before a test or restart destroys them.
 Separate expected behavior, observed behavior, impact, and the smallest known failure boundary.
 
-For an investigation likely to span several experiments, sessions, evidence sources, or consequential decisions, ask whether the record should stay inline, use temporary storage, or use permanent storage.
-If storage is requested, ask for the exact path and wait for the answer before writing an investigation file.
-Never choose the path or lifetime yourself.
+For an investigation likely to span several experiments, sessions, evidence sources, or consequential decisions, keep the record inline.
+If the user asks for a file, write it to the path that the user names.
 
 Use the claim schema and report format in [references/record-and-report.md](references/record-and-report.md).
 

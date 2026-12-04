@@ -16,9 +16,8 @@ Direct requests for causal analysis or non-software investigations need no debug
 Define the undesired outcome, affected parties, time and system scope, evidence cutoff, and the decision the analysis must support.
 Preserve applicable legal, safety, labor, privacy, and incident-response constraints.
 
-For analysis likely to span several experiments, sessions, evidence sources, or consequential decisions, ask whether the record should stay inline, use temporary storage, or use permanent storage.
-If storage is requested, ask for the exact path and wait for the answer before writing an analysis file.
-Do not choose a path or lifetime.
+For analysis likely to span several experiments, sessions, evidence sources, or consequential decisions, keep the record inline.
+If the user asks for a file, write it to the path that the user names.
 
 For regulated or safety-critical conclusions, use the required investigation protocol and qualified domain experts.
 This skill does not replace those authorities.
